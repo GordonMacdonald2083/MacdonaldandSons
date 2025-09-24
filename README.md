@@ -1,2 +1,2 @@
-# MacdonaldandSons
+# Macdonald and Sons
 Tech Docs
